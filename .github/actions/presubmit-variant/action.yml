@@ -20,7 +20,7 @@ runs:
           echo ".github/" >> .melangeignore && tree -a . && \
           sudo rm -rf /work && sudo mkdir /work
 
-    - uses: chainguard-images/actions/apko-build@edc551933ef2b49e50c15b002716f74e303108d2 # v1.0.41
+    - uses: chainguard-images/actions/apko-build@39d5c9517c8cc21573588efebf53b7eafb459171 # v1.0.42
       with:
         config: apko.yaml
         tag: quay.io/jetstack/${{ inputs.variant }}
