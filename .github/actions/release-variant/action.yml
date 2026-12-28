@@ -19,7 +19,7 @@ runs:
           echo ".github/" >> .melangeignore && tree -a . && \
           sudo rm -rf /work && sudo mkdir /work
 
-    - uses: chainguard-images/actions/apko-snapshot@e8907f11be16894d4012e2b160466c63ee8004ac # v1.0.43
+    - uses: chainguard-images/actions/apko-snapshot@dc798ba89d2b83c24bb8467487d581c0932535fa # v1.0.44
       with:
         config: apko.yaml
         archs: aarch64,armv7,ppc64le,x86_64,s390x
